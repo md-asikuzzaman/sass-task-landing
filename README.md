@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 SaaS Task Landing Page
+
+A modern SaaS task management landing page showcasing a productivity platform designed to help individuals and teams organize tasks, track goals, and improve workflow efficiency.
+
+**Live Demo:** [SaaS Task Landing Page](https://sass-task-landing.vercel.app/)
+
+## Overview
+
+A responsive landing page for a SaaS productivity platform, featuring modern UI sections, engaging animations, product highlights, and clear calls to action to deliver an intuitive user experience.
+
+## Key Features
+
+- **Modern Hero Section** — Engaging headline with clear calls to action.
+- **Feature Showcase** — Highlights task management, goal tracking, and productivity tools.
+- **Integration Ecosystem** — Showcases seamless connectivity with productivity tools.
+- **Interactive UI** — Smooth animations and transitions using Framer Motion.
+- **FAQ Section** — Answers common questions about pricing, plans, and security.
+- **Responsive Design** — Optimized layouts for mobile, tablet, and desktop.
+- **Reusable Components** — Modular and maintainable component architecture.
+
+## Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | Next.js 15, React 19, TypeScript |
+| UI & Styling | Tailwind CSS |
+| Animations | Framer Motion |
+| Icons | React Icons |
+| Testing | Jest, React Testing Library |
+| Build Tool | Next.js |
+| Deployment | Vercel |
 
 ## Getting Started
 
-First, run the development server:
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/md-asikuzzaman/sass-task-landing.git
+cd sass-task-landing
+```
+
+**2. Install dependencies**
+
+```bash
+npm install
+```
+
+**3. Start the development server**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build for production |
+| `npm run start` | Start production server |
+| `npm run test` | Run tests |
+| `npm run test:watch` | Run tests in watch mode |
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+Deployed on **Vercel** for fast and reliable hosting.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Live Website:** https://sass-task-landing.vercel.app/
