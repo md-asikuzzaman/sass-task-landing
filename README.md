@@ -67,4 +67,4 @@ Open [http://localhost:3000](http://localhost:3000) to view the application.
 
 Deployed on **Vercel** for fast and reliable hosting.
 
-**Live Website:** https://sass-task-landing.vercel.app/
+**Live Website:** https://sass-task-landing.vercel.app
